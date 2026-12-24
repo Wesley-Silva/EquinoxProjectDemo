@@ -2,7 +2,7 @@
 
 What is the Equinox Project?
 =====================
-The Equinox Project is a open-source project written in .NET Core
+The Equinox Project is a open-source project written in .NET 10
 
 The goal of this project is implement the most common used technologies and share with the technical community the best way to develop great applications with .NET
 
@@ -16,7 +16,7 @@ If you liked the project or if Equinox helped you, please give a star ;)
 Check my online courses at [desenvolvedor.io](https://desenvolvedor.io)
 
 ## How to use:
-- You will need the latest version of Visual Studio and the latest .NET Core SDK.
+- You will need the latest version of Visual Studio and the .NET 10 SDK.
 - ***Please check if you have installed the runtime version***
 - The latest SDK and tools can be downloaded from https://dot.net/core.
 
@@ -26,11 +26,11 @@ To know more about how to setup your enviroment visit the [Microsoft .NET Downlo
 
 ## Technologies implemented:
 
-- ASP.NET 9.0
+- ASP.NET 10.0
  - ASP.NET MVC Core 
  - ASP.NET WebApi Core with JWT Bearer Authentication
  - ASP.NET Identity Core
-- Entity Framework Core 9.0
+- Entity Framework Core 10.0
 - Custom Automatic Mapping (no more AutoMapper)
 - FluentValidator
 - NetDevPack.SimpleMediator (no more MediatR)

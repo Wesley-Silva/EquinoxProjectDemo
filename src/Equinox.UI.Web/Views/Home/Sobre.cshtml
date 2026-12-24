@@ -1,0 +1,43 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h2>@ViewData["Title"]</h2>
+<p>O Equinox Project é uma aplicação de código aberto em .NET 10 para gerenciamento de clientes, usada para demonstrar boas práticas de arquitetura.</p>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <h3>Clientes</h3>
+        <ul>
+            <li>Listar e ver os detalhes dos clientes</li>
+            <li>Cadastrar, editar e excluir (exige login com permissão)</li>
+        </ul>
+
+        <h3>Histórico</h3>
+        <ul>
+            <li>Cada alteração de um cliente é registrada (Event Sourcing)</li>
+            <li>O histórico mostra a ação, a data e o usuário responsável</li>
+        </ul>
+
+        <h3>Contas</h3>
+        <ul>
+            <li>Registro, login e logout com ASP.NET Identity</li>
+        </ul>
+    </div>
+    <div class="col-md-6">
+        <h3>API REST</h3>
+        <ul>
+            <li>Projeto separado (Equinox.Services.Api)</li>
+            <li>Autenticação e documentação com Swagger UI</li>
+        </ul>
+
+        <h3>Arquitetura</h3>
+        <ul>
+            <li>DDD (Domain Driven Design)</li>
+            <li>CQRS (separação entre comandos e consultas)</li>
+            <li>Event Sourcing</li>
+            <li>Unit of Work e Repository</li>
+        </ul>
+    </div>
+</div>

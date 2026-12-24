@@ -252,7 +252,7 @@
     <Alias n="25" Id="(@7 @22 @24)" />
     <Alias n="26" Id="(@7 Namespace=Equinox.Domain.Core.Events Type=IEventStore)" />
     <Alias n="27" Id="(@7 Namespace=Equinox.Domain.Core.Events Type=StoredEvent)" />
-    <Alias n="28" Uri="Assembly=$(ProgramFilesUri)/dotnet/packs/Microsoft.NETCore.App.Ref/8.0.3/ref/net8.0/System.Runtime.dll" />
+    <Alias n="28" Uri="Assembly=$(ProgramFilesUri)/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.0/ref/net10.0/System.Runtime.dll" />
     <Alias n="29" Id="(@7 @22 @24 Member=(Name=Equals OverloadingParameters=[(@28 Namespace=System Type=Object)]))" />
     <Alias n="30" Id="(@7 @22 @24 Member=(Name=EqualsCore OverloadingParameters=[(@7 @22 @24 ParameterIdentifier=0)]))" />
     <Alias n="31" Id="(@7 @22 @24 Member=(Name=op_Equality OverloadingParameters=[(@7 @22 Type=(Name=ValueObject GenericParameterCount=1 GenericArguments=[(@7 @22 @24 ParameterIdentifier=0)])),(@7 @22 Type=(Name=ValueObject GenericParameterCount=1 GenericArguments=[(@7 @22 @24 ParameterIdentifier=0)]))]))" />
@@ -478,26 +478,26 @@
     </Style>
   </Styles>
   <Paths>
-    <Path Id="490517ba-f3c3-44b4-82f8-1e3a4ed6777a.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.UI.Web\bin\Debug\net8.0\Equinox.UI.Web.dll" />
-    <Path Id="490517ba-f3c3-44b4-82f8-1e3a4ed6777a.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.UI.Web/bin/Debug/net8.0/Equinox.UI.Web.dll" />
-    <Path Id="788030d0-561b-4136-96b4-d5abfb5cfd07.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.CrossCutting.Identity\bin\Debug\net8.0\Equinox.Infra.CrossCutting.Identity.dll" />
-    <Path Id="788030d0-561b-4136-96b4-d5abfb5cfd07.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.CrossCutting.Identity/bin/Debug/net8.0/Equinox.Infra.CrossCutting.Identity.dll" />
-    <Path Id="851e7338-2397-4e8d-8199-fd1ead109418.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Application\bin\Debug\net8.0\Equinox.Application.dll" />
-    <Path Id="851e7338-2397-4e8d-8199-fd1ead109418.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Application/bin/Debug/net8.0/Equinox.Application.dll" />
-    <Path Id="91f0d76d-2bea-43d2-b123-dc29f2e87792.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.CrossCutting.Bus\bin\Debug\net8.0\Equinox.Infra.CrossCutting.Bus.dll" />
-    <Path Id="91f0d76d-2bea-43d2-b123-dc29f2e87792.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.CrossCutting.Bus/bin/Debug/net8.0/Equinox.Infra.CrossCutting.Bus.dll" />
-    <Path Id="9cc884b7-fa70-49e1-92a6-2b566e00fab9.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Domain.Core\bin\Debug\net8.0\Equinox.Domain.Core.dll" />
-    <Path Id="9cc884b7-fa70-49e1-92a6-2b566e00fab9.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Domain.Core/bin/Debug/net8.0/Equinox.Domain.Core.dll" />
-    <Path Id="b3000ad2-5eaa-49a2-8fc4-10df329b15b0.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.CrossCutting.IoC\bin\Debug\net8.0\Equinox.Infra.CrossCutting.IoC.dll" />
-    <Path Id="b3000ad2-5eaa-49a2-8fc4-10df329b15b0.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.CrossCutting.IoC/bin/Debug/net8.0/Equinox.Infra.CrossCutting.IoC.dll" />
-    <Path Id="bf28c988-9c1b-41f5-bd58-d2fcad7e80ba.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Domain\bin\Debug\net8.0\Equinox.Domain.dll" />
-    <Path Id="bf28c988-9c1b-41f5-bd58-d2fcad7e80ba.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Domain/bin/Debug/net8.0/Equinox.Domain.dll" />
-    <Path Id="c4036d98-a669-440c-9970-05db45815949.OutputPath" Value="D:\Projetos\EquinoxProject\tests\Equinox.Tests.Architecture\bin\Debug\net8.0\Equinox.Tests.Architecture.dll" />
-    <Path Id="c4036d98-a669-440c-9970-05db45815949.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/tests/Equinox.Tests.Architecture/bin/Debug/net8.0/Equinox.Tests.Architecture.dll" />
-    <Path Id="ea966ec3-85a6-4b57-82c1-5120e3390243.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Services.Api\bin\Debug\net8.0\Equinox.Services.Api.dll" />
-    <Path Id="ea966ec3-85a6-4b57-82c1-5120e3390243.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Services.Api/bin/Debug/net8.0/Equinox.Services.Api.dll" />
-    <Path Id="f0ddf87d-98a4-4237-91c9-fd865ed78abb.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.Data\bin\Debug\net8.0\Equinox.Infra.Data.dll" />
-    <Path Id="f0ddf87d-98a4-4237-91c9-fd865ed78abb.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.Data/bin/Debug/net8.0/Equinox.Infra.Data.dll" />
+    <Path Id="490517ba-f3c3-44b4-82f8-1e3a4ed6777a.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.UI.Web\bin\Debug\net10.0\Equinox.UI.Web.dll" />
+    <Path Id="490517ba-f3c3-44b4-82f8-1e3a4ed6777a.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.UI.Web/bin/Debug/net10.0/Equinox.UI.Web.dll" />
+    <Path Id="788030d0-561b-4136-96b4-d5abfb5cfd07.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.CrossCutting.Identity\bin\Debug\net10.0\Equinox.Infra.CrossCutting.Identity.dll" />
+    <Path Id="788030d0-561b-4136-96b4-d5abfb5cfd07.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.CrossCutting.Identity/bin/Debug/net10.0/Equinox.Infra.CrossCutting.Identity.dll" />
+    <Path Id="851e7338-2397-4e8d-8199-fd1ead109418.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Application\bin\Debug\net10.0\Equinox.Application.dll" />
+    <Path Id="851e7338-2397-4e8d-8199-fd1ead109418.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Application/bin/Debug/net10.0/Equinox.Application.dll" />
+    <Path Id="91f0d76d-2bea-43d2-b123-dc29f2e87792.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.CrossCutting.Bus\bin\Debug\net10.0\Equinox.Infra.CrossCutting.Bus.dll" />
+    <Path Id="91f0d76d-2bea-43d2-b123-dc29f2e87792.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.CrossCutting.Bus/bin/Debug/net10.0/Equinox.Infra.CrossCutting.Bus.dll" />
+    <Path Id="9cc884b7-fa70-49e1-92a6-2b566e00fab9.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Domain.Core\bin\Debug\net10.0\Equinox.Domain.Core.dll" />
+    <Path Id="9cc884b7-fa70-49e1-92a6-2b566e00fab9.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Domain.Core/bin/Debug/net10.0/Equinox.Domain.Core.dll" />
+    <Path Id="b3000ad2-5eaa-49a2-8fc4-10df329b15b0.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.CrossCutting.IoC\bin\Debug\net10.0\Equinox.Infra.CrossCutting.IoC.dll" />
+    <Path Id="b3000ad2-5eaa-49a2-8fc4-10df329b15b0.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.CrossCutting.IoC/bin/Debug/net10.0/Equinox.Infra.CrossCutting.IoC.dll" />
+    <Path Id="bf28c988-9c1b-41f5-bd58-d2fcad7e80ba.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Domain\bin\Debug\net10.0\Equinox.Domain.dll" />
+    <Path Id="bf28c988-9c1b-41f5-bd58-d2fcad7e80ba.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Domain/bin/Debug/net10.0/Equinox.Domain.dll" />
+    <Path Id="c4036d98-a669-440c-9970-05db45815949.OutputPath" Value="D:\Projetos\EquinoxProject\tests\Equinox.Tests.Architecture\bin\Debug\net10.0\Equinox.Tests.Architecture.dll" />
+    <Path Id="c4036d98-a669-440c-9970-05db45815949.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/tests/Equinox.Tests.Architecture/bin/Debug/net10.0/Equinox.Tests.Architecture.dll" />
+    <Path Id="ea966ec3-85a6-4b57-82c1-5120e3390243.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Services.Api\bin\Debug\net10.0\Equinox.Services.Api.dll" />
+    <Path Id="ea966ec3-85a6-4b57-82c1-5120e3390243.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Services.Api/bin/Debug/net10.0/Equinox.Services.Api.dll" />
+    <Path Id="f0ddf87d-98a4-4237-91c9-fd865ed78abb.OutputPath" Value="D:\Projetos\EquinoxProject\src\Equinox.Infra.Data\bin\Debug\net10.0\Equinox.Infra.Data.dll" />
+    <Path Id="f0ddf87d-98a4-4237-91c9-fd865ed78abb.OutputPathUri" Value="file:///D:/Projetos/EquinoxProject/src/Equinox.Infra.Data/bin/Debug/net10.0/Equinox.Infra.Data.dll" />
     <Path Id="ProgramFilesUri" Value="file:///C:/Program Files" />
   </Paths>
 </DirectedGraph>
